@@ -89,7 +89,7 @@ const SettingItem: React.FC<{ icon: string; label: string; onClick: () => void }
 const RoutesListScreen: React.FC = () => {
   const { navigate } = useAppStore();
   return (
-    <div className="min-h-screen pb-24" style={{ background: '#FCFDF9' }}>
+    <div className="min-h-screen pb-28" style={{ background: '#FCFDF9' }}>
       <div className="px-5 pt-12 pb-5" style={{ background: '#1B4332' }}>
         <h1 className="text-xl font-bold text-white">🗺️ Tüm Rotalar</h1>
         <p className="text-xs text-green-200 mt-1">Muğla bölgesindeki 5 ana güzergah</p>

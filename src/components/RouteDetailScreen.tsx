@@ -40,7 +40,7 @@ export const RouteDetailScreen: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen pb-24" style={{ background: '#FCFDF9' }}>
+    <div className="min-h-screen pb-52" style={{ background: '#FCFDF9' }}>
       {/* Header */}
       <div className="px-5 pt-12 pb-6 relative" style={{ background: `linear-gradient(160deg, ${route.color}dd 0%, ${route.color}99 100%)` }}>
         <button onClick={() => navigate('routes')} className="mb-4 w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">

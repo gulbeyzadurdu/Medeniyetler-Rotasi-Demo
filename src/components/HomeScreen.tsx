@@ -35,7 +35,7 @@ export const HomeScreen: React.FC = () => {
   const greeting = hour < 12 ? 'Günaydın' : hour < 18 ? 'İyi günler' : 'İyi akşamlar';
 
   return (
-    <div className="min-h-screen pb-24" style={{ background: '#FCFDF9' }}>
+    <div className="min-h-screen pb-28" style={{ background: '#FCFDF9' }}>
       {/* Hero Header */}
       <div className="px-5 pt-12 pb-6" style={{ background: 'linear-gradient(160deg, #1B4332 0%, #2d6a4f 100%)' }}>
         <div className="flex items-start justify-between mb-4">

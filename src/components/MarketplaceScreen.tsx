@@ -103,7 +103,7 @@ export const MarketplaceScreen: React.FC = () => {
     : SHOP_POINTS.filter(s => s.type === shopFilter);
 
   return (
-    <div className="min-h-screen pb-24" style={{ background: '#FCFDF9' }}>
+    <div className="min-h-screen pb-28" style={{ background: '#FCFDF9' }}>
       {/* Header */}
       <div className="px-5 pt-12 pb-4" style={{ background: '#1B4332' }}>
         <h1 className="text-xl font-bold text-white mb-1">🏪 Yerel Pazar Yeri</h1>
