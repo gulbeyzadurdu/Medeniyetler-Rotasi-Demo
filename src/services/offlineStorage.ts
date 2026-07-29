@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import type { UserProfile, UserStamp } from '../types';
+import type { UserStamp } from '../types';
 
 interface CachedTile {
   id: string;

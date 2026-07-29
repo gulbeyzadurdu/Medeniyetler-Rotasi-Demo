@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
-import { Award, QrCode, MapPin, Calendar, Download, Trophy, ChevronRight } from 'lucide-react';
+import { Award, Download, Trophy } from 'lucide-react';
 import { useAuthStore } from '../store/useAuthStore';
-import { useAppStore } from '../store/useAppStore';
 import { ROUTES } from '../constants/routes';
 import type { UserStamp } from '../types';
 import jsPDF from 'jspdf';
@@ -41,7 +40,6 @@ const DEMO_STAMPS: UserStamp[] = [
 
 export const PassportView: React.FC = () => {
   const { user } = useAuthStore();
-  const { navigate } = useAppStore();
   const [generating, setGenerating] = useState(false);
   const [genRouteId, setGenRouteId] = useState<string | null>(null);
 

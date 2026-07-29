@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, ChevronDown, ChevronUp, AlertTriangle, Shield, Leaf } from 'lucide-react';
+import { X, ChevronDown, ChevronUp, Shield, Leaf } from 'lucide-react';
 import { ROUTES } from '../constants/routes';
 
 // ── LNT Rules per route type ──────────────────────────────────

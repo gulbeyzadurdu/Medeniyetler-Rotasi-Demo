@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
-import { X, ChevronRight, BookOpen, CheckCircle2, Circle, Trophy, Lock, Star } from 'lucide-react';
-import { useAuthStore } from '../store/useAuthStore';
+import { X, Lock, Star } from 'lucide-react';
 
 // ── Course content ─────────────────────────────────────────────
 const COURSES = [

@@ -244,7 +244,7 @@ const BottomNav: React.FC<{ onSOS: () => void }> = ({ onSOS }) => {
 
 export default function App() {
   const { currentScreen, navigate, trackingSession } = useAppStore();
-  const { isAuthenticated, authMethod } = useAuthStore();
+  const { isAuthenticated } = useAuthStore();
   const [showSOS, setShowSOS] = useState(false);
   const [isOffline, setIsOffline] = useState(!navigator.onLine);
 

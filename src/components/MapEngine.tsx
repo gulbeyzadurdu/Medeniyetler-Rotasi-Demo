@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { MapPin, Layers, Wifi, WifiOff, Navigation, ZoomIn, ZoomOut } from 'lucide-react';
+import { MapPin, Layers, WifiOff, Navigation, ZoomIn, ZoomOut } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 import { useAuthStore } from '../store/useAuthStore';
 import { ROUTES, POI_CATEGORIES, MUGLA_CENTER } from '../constants/routes';
@@ -84,7 +84,6 @@ export const MapEngine: React.FC<MapEngineProps> = ({ selectedRouteId, fullscree
     ROUTES.forEach(route => {
       if (selectedRouteId && route.id !== selectedRouteId) return;
 
-      const isActive = !selectedRouteId;
       const opacity = selectedRouteId === route.id ? 1 : 0.75;
 
       // Draw approximate route as polyline through checkpoints

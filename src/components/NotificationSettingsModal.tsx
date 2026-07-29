@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronLeft, Bell, BellOff, AlertTriangle, CloudRain, Thermometer, Trophy, Radio } from 'lucide-react';
+import { ChevronLeft, Bell, AlertTriangle, CloudRain, Thermometer, Trophy, Radio } from 'lucide-react';
 
 interface Props { onClose: () => void; }
 

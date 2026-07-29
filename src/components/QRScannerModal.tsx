@@ -1,5 +1,5 @@
 import React, { useRef, useEffect, useState } from 'react';
-import { Camera, X, Flashlight, ScanLine } from 'lucide-react';
+import { X, ScanLine } from 'lucide-react';
 import jsQR from 'jsqr';
 import { useAuthStore } from '../store/useAuthStore';
 import { useAppStore } from '../store/useAppStore';
@@ -19,7 +19,6 @@ export const QRScannerModal: React.FC<QRScannerModalProps> = ({ onClose }) => {
   const [scanning, setScanning] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<string | null>(null);
-  const [flash, setFlash] = useState(false);
 
   const { canStartTracking, user } = useAuthStore();
   const { startTracking, navigate } = useAppStore();

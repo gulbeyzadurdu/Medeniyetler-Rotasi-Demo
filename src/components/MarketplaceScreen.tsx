@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronRight, Star, MapPin, Heart, Clock, Phone, Wrench, ShoppingBag, Store } from 'lucide-react';
+import { ChevronRight, Star, MapPin, Heart, Clock, Phone } from 'lucide-react';
 import type { MarketplaceItem } from '../types';
 
 const MARKETPLACE_ITEMS: MarketplaceItem[] = [

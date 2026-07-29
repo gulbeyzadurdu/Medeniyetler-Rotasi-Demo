@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, Download, Trash2, HardDrive, CheckCircle2, Loader2, WifiOff } from 'lucide-react';
 import { ROUTES } from '../constants/routes';
-import { offlineStorage } from '../services/offlineStorage';
+import { offlineStorage, db } from '../services/offlineStorage';
 
 interface Props { onClose: () => void; }
 
@@ -40,7 +40,7 @@ export const OfflineMapModal: React.FC<Props> = ({ onClose }) => {
   };
 
   const handleDelete = async (routeId: string) => {
-    await offlineStorage.db.routes.delete(routeId);
+    await db.routes.delete(routeId);
     setCaches(prev => prev.map(c => c.routeId === routeId ? { ...c, cached: false } : c));
     setTotalUsedMb(prev => Math.max(0, prev - 22.4));
   };

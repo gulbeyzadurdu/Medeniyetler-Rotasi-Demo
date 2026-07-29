@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, CheckCircle2, Circle, ChevronRight, AlertTriangle, Backpack, Bike } from 'lucide-react';
+import { X, CheckCircle2, Circle, ChevronRight, AlertTriangle, Backpack } from 'lucide-react';
 
 // ── Equipment recommendations ─────────────────────────────────
 const EQUIPMENT_HIKING = [
